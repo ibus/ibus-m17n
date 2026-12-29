@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: ibus-m17n 1.4.1\n"
 "Report-Msgid-Bugs-To: http://code.google.com/p/ibus/issues/entry\n"
 "POT-Creation-Date: 2026-11-22 12:33+0100\n"
-"PO-Revision-Date: 2026-12-29 03:18+0000\n"
-"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
+"PO-Revision-Date: 2026-12-29 11:01+0000\n"
+"Last-Translator: Mike FABIAN <mfabian@redhat.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/ibus-m17n/app/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -38,11 +38,11 @@ msgstr "水平"
 
 #: src/ibus-m17n-preferences-gtk3.ui:36 src/ibus-m17n-preferences-gtk4.ui:14
 msgid "Single"
-msgstr "單一"
+msgstr "單線"
 
 #: src/ibus-m17n-preferences-gtk3.ui:40 src/ibus-m17n-preferences-gtk4.ui:15
 msgid "Double"
-msgstr "雙倍"
+msgstr "雙線"
 
 #: src/ibus-m17n-preferences-gtk3.ui:44 src/ibus-m17n-preferences-gtk4.ui:16
 msgid "Low"
@@ -70,7 +70,7 @@ msgstr "底線:"
 
 #: src/ibus-m17n-preferences-gtk3.ui:211 src/ibus-m17n-preferences-gtk4.ui:43
 msgid "<b>Pre-edit Appearance</b>"
-msgstr "<b>編輯前外觀</b>"
+msgstr "<b>預編輯文字外觀</b>"
 
 #: src/ibus-m17n-preferences-gtk3.ui:244 src/ibus-m17n-preferences-gtk4.ui:118
 msgid "Lookup Table Orientation:"
