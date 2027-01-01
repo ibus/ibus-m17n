@@ -1,0 +1,123 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Huang Peng <shawn.p.huang@gmail.com>
+# This file is distributed under the same license as the ibus-m17n package.
+# naly zzwd <xeanhort007@gmail.com>, 2026, 2027.
+msgid ""
+msgstr ""
+"Project-Id-Version: ibus-m17n 1.4.42\n"
+"Report-Msgid-Bugs-To: http://code.google.com/p/ibus/issues/entry\n"
+"POT-Creation-Date: 2026-12-29 16:04+0100\n"
+"PO-Revision-Date: 2027-01-01 02:39+0000\n"
+"Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
+"Language-Team: Catalan <https://translate.fedoraproject.org/projects/ibus-"
+"m17n/app/ca/>\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
+
+#: src/m17nutil.c:363
+msgid "M17N"
+msgstr "M17N"
+
+#: src/ibus-m17n-preferences-gtk3.ui:14 src/ibus-m17n-preferences-gtk4.ui:8
+msgid "System"
+msgstr "Sistema"
+
+#: src/ibus-m17n-preferences-gtk3.ui:18 src/ibus-m17n-preferences-gtk4.ui:7
+msgid "Vertical"
+msgstr "Vertical"
+
+#: src/ibus-m17n-preferences-gtk3.ui:22 src/ibus-m17n-preferences-gtk4.ui:6
+msgid "Horizontal"
+msgstr "Horitzontal"
+
+#: src/ibus-m17n-preferences-gtk3.ui:36 src/ibus-m17n-preferences-gtk4.ui:14
+msgid "Single"
+msgstr "Simple"
+
+#: src/ibus-m17n-preferences-gtk3.ui:40 src/ibus-m17n-preferences-gtk4.ui:15
+msgid "Double"
+msgstr "Doble"
+
+#: src/ibus-m17n-preferences-gtk3.ui:44 src/ibus-m17n-preferences-gtk4.ui:16
+msgid "Low"
+msgstr "Baix"
+
+#: src/ibus-m17n-preferences-gtk3.ui:48 src/ibus-m17n-preferences-gtk4.ui:13
+msgid "None"
+msgstr "Cap"
+
+#: src/ibus-m17n-preferences-gtk3.ui:57 src/ibus-m17n-preferences-gtk4.ui:21
+msgid "Preferences"
+msgstr "Preferències"
+
+#: src/ibus-m17n-preferences-gtk3.ui:172 src/ibus-m17n-preferences-gtk4.ui:57
+msgid "Foreground:"
+msgstr "Primer pla:"
+
+#: src/ibus-m17n-preferences-gtk3.ui:181 src/ibus-m17n-preferences-gtk4.ui:71
+msgid "Background:"
+msgstr "Fons:"
+
+#: src/ibus-m17n-preferences-gtk3.ui:196 src/ibus-m17n-preferences-gtk4.ui:85
+msgid "Underline:"
+msgstr "Subratllat:"
+
+#: src/ibus-m17n-preferences-gtk3.ui:211 src/ibus-m17n-preferences-gtk4.ui:43
+msgid "<b>Pre-edit Appearance</b>"
+msgstr "<b>Aparença de la preedició</b>"
+
+#: src/ibus-m17n-preferences-gtk3.ui:244 src/ibus-m17n-preferences-gtk4.ui:118
+msgid "Lookup Table Orientation:"
+msgstr "Orientació de la taula de cerca:"
+
+#: src/ibus-m17n-preferences-gtk3.ui:260 src/ibus-m17n-preferences-gtk4.ui:130
+msgid "Use US keyboard layout"
+msgstr "Usa la disposició de teclat dels EUA"
+
+#: src/ibus-m17n-preferences-gtk3.ui:280 src/ibus-m17n-preferences-gtk4.ui:104
+msgid "<b>Other</b>"
+msgstr "<b>Altres</b>"
+
+#: src/ibus-m17n-preferences-gtk3.ui:299 src/ibus-m17n-preferences-gtk4.ui:141
+msgid "General"
+msgstr "General"
+
+#: src/ibus-m17n-preferences-gtk3.ui:347 src/ibus-m17n-preferences-gtk4.ui:166
+msgid "<b>m17n-lib Configuration</b>"
+msgstr "<b>Configuració de m17n-lib</b>"
+
+#: src/ibus-m17n-preferences-gtk3.ui:362 src/ibus-m17n-preferences-gtk4.ui:176
+msgid "Advanced"
+msgstr "Avançat"
+
+#: src/ibus-m17n-preferences-gtk4.ui:188
+msgid "Close"
+msgstr "Tanca"
+
+#: src/ibus-setup-m17n.desktop.in.in:2
+msgid "IBus M17N Setup"
+msgstr "Configuració de l'IBus M17N"
+
+#: src/ibus-setup-m17n.desktop.in.in:3
+msgid "Set up IBus M17N engine"
+msgstr "Configura el motor M17N de l'IBus"
+
+#: org.freedesktop.ibus.engine.m17n.metainfo.xml.in:6
+msgid "Ibus M17N"
+msgstr "Ibus M17N"
+
+#: org.freedesktop.ibus.engine.m17n.metainfo.xml.in:7
+msgid "M17N input engine for IBus"
+msgstr "Motor d'entrada M17N per a l'IBus"
+
+#: org.freedesktop.ibus.engine.m17n.metainfo.xml.in:9
+msgid ""
+"This multilingualization input method allows entering many languages using "
+"the input methods from the m17n library."
+msgstr ""
+"Aquest mètode d'entrada multilingüe permet escriure en moltes llengües fent "
+"servir els mètodes d'entrada de la biblioteca m17n."
